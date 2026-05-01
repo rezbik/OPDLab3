@@ -192,4 +192,13 @@ transform = Transform3D(1.73205, 0, 1, 0, 2, 0, -1, 0, 1.73205, -30.1261, 2.4268
 [node name="cube4" parent="Decoration" unique_id=495920414 instance=ExtResource("10_5ksau")]
 transform = Transform3D(1.12202, 1.39419, -2.40776, 1.53922, 1.85165, 1.78946, 2.31773, -1.90463, -0.0227883, -0.881504, 13.0297, -30.1859)
 
+[node name="Label3D" type="Label3D" parent="." unique_id=73558747]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.6754582, 4.241672, -3.66397)
+billboard = 2
+text = "жизнь ворам 
+жизнь ментам 
+жизнь спортсменам
+ жизнь Анастасии Алексеевне"
+font_size = 20
+
 [connection signal="health_updated" from="Player" to="HUD" method="_on_health_updated"]
